@@ -1,9 +1,9 @@
-🌿 Minding You: a Nairobi-based informative website
+# 🌿 Minding You: a Nairobi-based informative website
 
 a website designed to help users find resources that can be used to achieve peak mental wellness in Nairobi.
 
 
-🚀 key features
+## 🚀 key features
 
 Minding You is built to be a reliable informative source, featuring:
 
@@ -14,6 +14,6 @@ alternatives: other wholesome outdoor activities that you can incorporate regula
 support: contact me in case of any feedback and/or updates that you would like to share.
 
 
-🛠 tech stack
+## 🛠 tech stack
 
 the website is built on a html/css frontend interface.
